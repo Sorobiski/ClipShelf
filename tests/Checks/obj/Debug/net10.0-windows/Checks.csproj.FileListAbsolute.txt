@@ -1,0 +1,14 @@
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\bin\Debug\net10.0-windows\Checks.exe
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\bin\Debug\net10.0-windows\Checks.deps.json
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\bin\Debug\net10.0-windows\Checks.runtimeconfig.json
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\bin\Debug\net10.0-windows\Checks.dll
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\bin\Debug\net10.0-windows\Checks.pdb
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\Checks.GeneratedMSBuildEditorConfig.editorconfig
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\Checks.AssemblyInfoInputs.cache
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\Checks.AssemblyInfo.cs
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\Checks.csproj.CoreCompileInputs.cache
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\Checks.dll
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\refint\Checks.dll
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\Checks.pdb
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\Checks.genruntimeconfig.cache
+E:\workspace\ClipShelf-release\ClipShelf\tests\Checks\obj\Debug\net10.0-windows\ref\Checks.dll

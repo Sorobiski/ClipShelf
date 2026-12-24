@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>Exe</OutputType>
+    <StartupObject>ReviewChecks</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/*.cs;../../src/Components/*.cs"/>
+    <EmbeddedResource Include="../../src/Layout/Default.json" LogicalName="DefaultLayout"/>
+  </ItemGroup>
+</Project>

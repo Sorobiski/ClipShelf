@@ -1,0 +1,12 @@
+E:\workspace\ClipShelf-release\ClipShelf\src\bin\Release\net10.0-windows\win-x64\ClipShelf.exe
+E:\workspace\ClipShelf-release\ClipShelf\src\bin\Release\net10.0-windows\win-x64\ClipShelf.deps.json
+E:\workspace\ClipShelf-release\ClipShelf\src\bin\Release\net10.0-windows\win-x64\ClipShelf.runtimeconfig.json
+E:\workspace\ClipShelf-release\ClipShelf\src\bin\Release\net10.0-windows\win-x64\ClipShelf.dll
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\ClipShelf.GeneratedMSBuildEditorConfig.editorconfig
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\ClipShelf.AssemblyInfoInputs.cache
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\ClipShelf.AssemblyInfo.cs
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\ClipShelf.csproj.CoreCompileInputs.cache
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\ClipShelf.dll
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\refint\ClipShelf.dll
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\ClipShelf.genruntimeconfig.cache
+E:\workspace\ClipShelf-release\ClipShelf\src\obj\Release\net10.0-windows\win-x64\ref\ClipShelf.dll

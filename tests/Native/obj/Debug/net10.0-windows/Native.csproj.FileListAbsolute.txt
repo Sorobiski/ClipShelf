@@ -1,0 +1,14 @@
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\bin\Debug\net10.0-windows\Native.exe
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\bin\Debug\net10.0-windows\Native.deps.json
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\bin\Debug\net10.0-windows\Native.runtimeconfig.json
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\bin\Debug\net10.0-windows\Native.dll
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\bin\Debug\net10.0-windows\Native.pdb
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\Native.GeneratedMSBuildEditorConfig.editorconfig
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\Native.AssemblyInfoInputs.cache
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\Native.AssemblyInfo.cs
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\Native.csproj.CoreCompileInputs.cache
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\Native.dll
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\refint\Native.dll
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\Native.pdb
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\Native.genruntimeconfig.cache
+E:\workspace\ClipShelf-release\ClipShelf\tests\Native\obj\Debug\net10.0-windows\ref\Native.dll

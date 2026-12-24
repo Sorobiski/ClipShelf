@@ -1,0 +1,110 @@
+{
+  "format": "clipshelf/1",
+  "auto": false,
+  "w": 442,
+  "h": 536,
+  "bg": "#281e29",
+  "nodes": [
+    {
+      "id": "title",
+      "type": "title",
+      "text": "Cuttings",
+      "x": 18,
+      "y": 12,
+      "w": 205,
+      "h": 38,
+      "tint": "#ffde9a",
+      "size": 24
+    },
+    {
+      "id": "capture",
+      "type": "toggle",
+      "text": "Capture",
+      "x": 223,
+      "y": 14,
+      "w": 122,
+      "h": 36
+    },
+    {
+      "id": "pin",
+      "type": "toggle",
+      "text": "Pin",
+      "x": 351,
+      "y": 14,
+      "w": 82,
+      "h": 36
+    },
+    {
+      "id": "hint",
+      "type": "text",
+      "text": "Click to copy back. Tick boxes to group.",
+      "x": 18,
+      "y": 52,
+      "w": 406,
+      "h": 25,
+      "tint": "#a8c4d5",
+      "size": 14
+    },
+    {
+      "id": "items",
+      "type": "collection",
+      "text": "A small collection of copied passages\nClick an entry to copy it back\nTick several excerpts to export together",
+      "x": 16,
+      "y": 85,
+      "w": 410,
+      "h": 322
+    },
+    {
+      "id": "summary",
+      "type": "text",
+      "text": "No excerpts yet",
+      "x": 18,
+      "y": 414,
+      "w": 356,
+      "h": 31,
+      "tint": "#88e2bf",
+      "size": 14
+    },
+    {
+      "id": "help",
+      "type": "help",
+      "text": "Plain text only. Copy something after opening. Tick boxes, Ctrl-click or Shift-click to group. Right-click to clear. Export keeps copy order, oldest first. One click restores that text without adding a row. Pause before copying private material. Closing discards temporary entries.",
+      "x": 391,
+      "y": 412,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "id": "export",
+      "type": "button",
+      "text": "Save marked",
+      "x": 16,
+      "y": 453,
+      "w": 202,
+      "h": 42,
+      "tint": "#ffd68a"
+    },
+    {
+      "id": "all",
+      "type": "button",
+      "text": "Export all",
+      "x": 228,
+      "y": 453,
+      "w": 198,
+      "h": 42,
+      "tint": "#694352"
+    },
+    {
+      "id": "privacy",
+      "type": "text",
+      "text": "Memory only   /   Closing discards the list",
+      "x": 18,
+      "y": 501,
+      "w": 406,
+      "h": 26,
+      "tint": "#a9bacd",
+      "size": 13
+    }
+  ],
+  "edges": []
+}
