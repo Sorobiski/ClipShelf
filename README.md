@@ -3,6 +3,7 @@
 [![Platform: Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-0078D6.svg?logo=windows&logoColor=white)](#try-it)
 [![Runtime: .NET 10](https://img.shields.io/badge/Runtime-.NET%2010-512BD4.svg?logo=dotnet&logoColor=white)](#try-it)
 [![Privacy: Zero Telemetry](https://img.shields.io/badge/Privacy-Zero%20Telemetry-success.svg)](#try-it)
+
 A temporary Windows clipboard for collecting quotes, research notes and Markdown. Pin the window above your editor, copy a few passages, then choose what belongs together.
 
 ![Clip Shelf with two sample passages selected](docs/preview.png)
